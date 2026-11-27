@@ -5,8 +5,8 @@ autocorrect fail and nothing else.
 
 ## The line
 
-> Meant to text my grandma 'happy birthday.' Autocorrect sent 'happy
-> birthday, Brenda.' My grandma is not Brenda. Brenda is delighted.
+> Happy birthday, Brenda! I love you, Grandma. I mean Brenda. I mean — the
+> cake says Brenda. See you Sunday, Brenda.
 
 ## How it works
 
