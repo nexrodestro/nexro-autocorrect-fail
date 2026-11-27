@@ -5,8 +5,8 @@ autocorrect fail and nothing else.
 
 ## The line
 
-> I meant to text my boss 'I'll bring the donuts,' but autocorrect sent 'I'll
-> bring the divorce papers' and HR has questions I cannot answer.
+> Meant to text my grandma 'happy birthday.' Autocorrect sent 'happy
+> birthday, Brenda.' My grandma is not Brenda. Brenda is delighted.
 
 ## How it works
 
